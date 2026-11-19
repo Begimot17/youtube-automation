@@ -33,3 +33,5 @@ data/
 logs/
 finalTEMP_MPY_wvf_snd.mp4
 sandbox/
+# Реальные аккаунты и пароли, не коммитить
+config/my_next_channels
